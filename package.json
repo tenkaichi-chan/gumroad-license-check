@@ -1,0 +1,15 @@
+{
+  "name": "gumroad-license-check",
+  "version": "1.0.0",
+  "description": "Verify Gumroad license keys and decide access correctly (memberships, cancellations, refunds, chargebacks). Node, Cloudflare Workers, Deno. No dependencies.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "bin": { "gumroad-license-check": "cli.mjs" },
+  "files": ["index.mjs", "cli.mjs"],
+  "scripts": { "test": "node test/check.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["gumroad", "license", "license-key", "membership", "subscription", "cloudflare-workers", "saas", "indie"],
+  "author": "tenkaichi-chan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/tenkaichi-chan/gumroad-license-check.git" }
+}
